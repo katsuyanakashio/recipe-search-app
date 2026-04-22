@@ -7,7 +7,7 @@ ruby '3.4.8'
 gem 'rails', '~> 8.1.0'
 
 # データベース
-gem 'sqlite3', '~> 2.1'
+gem 'sqlite3', '~> 2.9'
 
 # アセットパイプライン
 gem 'sprockets-rails'
